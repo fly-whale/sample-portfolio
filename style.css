@@ -1,0 +1,43 @@
+.head{
+    background-color: rgb(5, 2, 35);
+    color: rgb(240, 240, 240);
+}
+.nev{
+    background-color:rgb(255, 255, 255);
+    color: rgb(0, 98, 246);
+}
+.Text{
+    font-weight: bold;
+    font-style: italic;
+ 
+}
+.section{
+    background-color: rgb(5, 2, 35);
+    color: rgb(240, 240, 240);
+
+}
+.expi{
+    width: 20em;
+    height: 8em;
+    background-color: rgba(197, 153, 238, 0.122);
+    color: rgb(255, 255, 255);
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+}
+.expi:hover{
+    background-color: rgb(18, 0, 98);
+    color:rgb(255, 255, 255);
+    transition: transform .2s;
+    width: 22em;
+    height: 10em;
+
+}
+.serv{
+    font-family: 'Courier New', Courier, monospace;
+    cursor: pointer;
+}
+.serv :hover{
+    transition: transform .2s;
+    background-color: rgba(2, 2, 76, 0.24);
+    color: white;
+}
